@@ -1,0 +1,22 @@
+[eda]
+The dataset is imbalanced, with far more negative tweets than neutral or positive ones. Tweets are short, about {mean_words} words on average, and about {stopword_share}% of words are stopwords. Because of the imbalance, we checked F1-score along with accuracy.
+[features]
+We used TF-IDF on single words and word pairs, giving {features} features.
+It gives more weight to informative words and less to very common ones.
+Word pairs keep some context, and we kept negations like "not".
+We used Logistic Regression with balanced class weights.
+We chose C={best_C} using the validation set.
+Test accuracy was {test_accuracy}, compared with {baseline} for always guessing negative.
+[fit]
+Training accuracy was {train_accuracy} and validation accuracy was {validation_accuracy}, so the model is overfitting to some extent. Test accuracy was {test_accuracy}, close to validation. Neutral was the hardest class to predict.
+[deployment]
+We deployed the model as a Streamlit web dashboard.
+The live stream replays unseen test tweets one at a time to simulate real-time input. Each tweet is cleaned, converted to TF-IDF features and classified, then the dashboard updates.
+In our dashboard runs, average latency was about 1.6 to 2.1 ms per tweet.
+The model responded quickly; the visible gap between tweets is the delay we set.
+Predictions were stable, as the same input always gives the same output.
+An alert appeared when negative tweets reached 90% of the last 10, with the threshold at 0.80.
+Some predictions were wrong, for example a complaint about flight delays was marked neutral.
+A challenge was that we had no live Twitter feed, so we simulated one.
+[experiments]
+The model relies on words it saw during training and does not truly understand meaning. It marked a sarcastic delay complaint as positive and "not bad" sentences as negative. The Hinglish sentence was predicted negative, probably because of English words like "late". Unrelated text still got one of the three labels. Emojis and capitals did not change the result, as cleaning removes them. Slang lowered confidence to 0.83, while a few typos had no effect. "No thank you" was still predicted positive. On our own sentences the model matched 7 of 8, which is too few to compare fairly with test accuracy.

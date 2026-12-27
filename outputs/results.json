@@ -1,0 +1,252 @@
+{
+ "rows": 14640,
+ "classes": {
+  "negative": 9178,
+  "neutral": 3099,
+  "positive": 2363
+ },
+ "length": {
+  "mean": 17.7,
+  "50%": 19.0,
+  "min": 2.0,
+  "max": 36.0
+ },
+ "samples": [
+  [
+   "positive",
+   "@VirginAmerica plus you've added commercials to the experience... tacky."
+  ],
+  [
+   "neutral",
+   "@VirginAmerica What @dhepburn said."
+  ],
+  [
+   "negative",
+   "@VirginAmerica it's really aggressive to blast obnoxious \"entertainment\" in your guests' faces &amp; they have little recourse"
+  ]
+ ],
+ "stopword_share": 41.3,
+ "top_stopwords": [
+  "to",
+  "the",
+  "i",
+  "a",
+  "for",
+  "and",
+  "on",
+  "you",
+  "my",
+  "is"
+ ],
+ "rows_after_cleaning": 13991,
+ "clean_examples": [
+  [
+   "@VirginAmerica plus you've added commercials to the experience... tacky.",
+   "plus ve added commercials experience tacky"
+  ],
+  [
+   "@VirginAmerica it's really aggressive to blast obnoxious \"entertainment\" in your guests' faces &amp; they have little recourse",
+   "really aggressive blast obnoxious entertainment guests faces little recourse"
+  ],
+  [
+   "@VirginAmerica and it's a really big bad thing about it",
+   "really big bad thing"
+  ]
+ ],
+ "split": [
+  9793,
+  2099,
+  2099
+ ],
+ "C_search": {
+  "0.1": 0.692,
+  "0.5": 0.705,
+  "1": 0.71,
+  "3": 0.706,
+  "10": 0.698
+ },
+ "best_C": 1,
+ "features": 10832,
+ "baseline_accuracy": 0.6450690805145307,
+ "train_accuracy": 0.8927805575411007,
+ "validation_accuracy": 0.7660790852787042,
+ "test_accuracy": 0.7741781800857551,
+ "report": {
+  "negative": {
+   "precision": 0.8860759493670886,
+   "recall": 0.827178729689808,
+   "f1-score": 0.8556149732620321,
+   "support": 1354.0
+  },
+  "neutral": {
+   "precision": 0.5605749486652978,
+   "recall": 0.6423529411764706,
+   "f1-score": 0.5986842105263158,
+   "support": 425.0
+  },
+  "positive": {
+   "precision": 0.6666666666666666,
+   "recall": 0.725,
+   "f1-score": 0.6946107784431138,
+   "support": 320.0
+  },
+  "accuracy": 0.7741781800857551,
+  "macro avg": {
+   "precision": 0.7044391882330175,
+   "recall": 0.7315105569554262,
+   "f1-score": 0.7163033207438206,
+   "support": 2099.0
+  },
+  "weighted avg": {
+   "precision": 0.7867196388561805,
+   "recall": 0.7741781800857551,
+   "f1-score": 0.7790466471521067,
+   "support": 2099.0
+  }
+ },
+ "errors": [
+  [
+   "@united I have a question about my interview process I had only one interview but was the last person is that good or bad",
+   "neutral",
+   "negative"
+  ],
+  [
+   "@AmericanAir crew did the best they could but it was out of their control. You only get one chance of a honeymoon &amp; you failed miserably",
+   "negative",
+   "neutral"
+  ],
+  [
+   "@AmericanAir you bet make this screw up right (for once). Things I need in bag for my job and you have \"grounded\" me today #painandsuffering",
+   "negative",
+   "neutral"
+  ],
+  [
+   "@JetBlue I'm not sure if you can do anything to help me with that, but if you can that'd be great.",
+   "neutral",
+   "positive"
+  ],
+  [
+   "@AmericanAir flight 1388 tomorrow 5:15 am, status please, thanks",
+   "neutral",
+   "positive"
+  ],
+  [
+   "@united They held the plane! Made it!!",
+   "positive",
+   "negative"
+  ]
+ ],
+ "latency_ms": [
+  0.37988050607964396,
+  0.5504600820131587
+ ],
+ "unexpected": [
+  [
+   "I love eating mangoes in summer",
+   "positive",
+   0.66
+  ],
+  [
+   "Oh great, another three hour delay. Just what I wanted",
+   "positive",
+   0.72
+  ],
+  [
+   "The flight was not bad at all",
+   "negative",
+   0.81
+  ],
+  [
+   "yeh flight bahut late thi yaar",
+   "negative",
+   0.76
+  ],
+  [
+   "asdfgh qwerty zxcvb",
+   "neutral",
+   0.52
+  ]
+ ],
+ "modified": [
+  [
+   "Thank you for the great flight and friendly crew",
+   "positive",
+   1.0
+  ],
+  [
+   "Thank you for the great flight and friendly crew \ud83d\ude21\ud83d\ude21",
+   "positive",
+   1.0
+  ],
+  [
+   "thx 4 d gr8 flyt n frndly crew",
+   "positive",
+   0.83
+  ],
+  [
+   "Thank you for the graet flihgt and freindly crew",
+   "positive",
+   1.0
+  ],
+  [
+   "THANK YOU FOR THE GREAT FLIGHT AND FRIENDLY CREW!!!",
+   "positive",
+   1.0
+  ],
+  [
+   "No thank you for the flight and crew",
+   "positive",
+   0.68
+  ]
+ ],
+ "mine": [
+  [
+   "the staff helped my grandma board, really kind of them",
+   "positive",
+   0.73,
+   "positive"
+  ],
+  [
+   "landed early and my bag came out first, love it",
+   "positive",
+   0.65,
+   "positive"
+  ],
+  [
+   "two hours on the runway and not a single update",
+   "negative",
+   0.87,
+   "negative"
+  ],
+  [
+   "seat was broken and the food was cold",
+   "negative",
+   0.56,
+   "negative"
+  ],
+  [
+   "can i change my seat online after booking",
+   "neutral",
+   0.72,
+   "neutral"
+  ],
+  [
+   "is flight 204 leaving from terminal 2",
+   "neutral",
+   0.53,
+   "neutral"
+  ],
+  [
+   "wow lost my bag again, amazing service",
+   "negative",
+   0.5,
+   "negative"
+  ],
+  [
+   "not a bad flight at all tbh",
+   "negative",
+   0.78,
+   "positive"
+  ]
+ ]
+}

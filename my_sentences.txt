@@ -1,0 +1,8 @@
+positive | the staff helped my grandma board, really kind of them
+positive | landed early and my bag came out first, love it
+negative | two hours on the runway and not a single update
+negative | seat was broken and the food was cold
+neutral | can i change my seat online after booking
+neutral | is flight 204 leaving from terminal 2
+negative | wow lost my bag again, amazing service
+positive | not a bad flight at all tbh
